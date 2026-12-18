@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="crisis/crisis.vcxproj" Id="83707eb6-e9f1-403e-b41f-8a95890a2472" />
+</Solution>

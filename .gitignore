@@ -1,0 +1,12 @@
+bin/
+build/
+.vs/
+*.user
+backend/.venv/
+__pycache__/
+*.pyc
+tools/*_report.txt
+tools/*_log.txt
+dist/
+tools/frontend_log_copy.txt
+.pytest_cache/
